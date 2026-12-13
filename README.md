@@ -1,161 +1,147 @@
+<!-- ═══════════════════════════════ HERO ═══════════════════════════════ -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0b1020&height=90&section=header&text=Ender%20Guaina&fontSize=34&fontColor=ffffff" alt="Ender Guaina" />
 
-  <h2>Full-Stack Developer | React & .NET</h2>
-  <img
-    src="https://readme-typing-svg.herokuapp.com/?lines=Construindo%20interfaces%20%F0%9F%94%A5%20limpas%20e%20produtivas&center=true&width=820&size=26"
-    alt="Animated typing"
-  />
+<img src="./assets/banner.svg" width="100%" alt="Ender Guaina — Full-Stack Developer · React & .NET" />
 
-  <div>
-    <img
-      src="https://komarev.com/ghpvc/?username=EnderJGV&color=00b3ff&style=flat&label=Visualiza%C3%A7%C3%B5es"
-      alt="Profile views"
-    />
-  </div>
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/ender-josue"><img src="https://img.shields.io/badge/LinkedIn-ender--josue-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=070b18" alt="LinkedIn" /></a>
+<a href="mailto:ender.guaina@gmail.com"><img src="https://img.shields.io/badge/E--mail-ender.guaina-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=070b18" alt="E-mail" /></a>
+<a href="https://github.com/EnderJGV?tab=followers"><img src="https://img.shields.io/github/followers/EnderJGV?style=for-the-badge&logo=github&logoColor=white&label=Seguidores&labelColor=070b18&color=22d3ee" alt="Seguidores" /></a>
+<img src="https://komarev.com/ghpvc/?username=EnderJGV&style=for-the-badge&color=22d3ee&label=Visitas" alt="Visitas" />
+
 </div>
 
----
+<br/>
 
-## Dashboard
-<div style="display:flex; flex-wrap:wrap; justify-content:center; gap:14px; align-items:flex-start; margin-top:14px;">
-  <div style="flex:1 1 420px; max-width:420px; min-width:280px; background:rgba(11,16,32,0.92); border:1px solid rgba(34,211,238,0.25); border-radius:18px; padding:14px 16px;">
-    <h3 style="margin:0 0 10px; font-size:16px;">Sobre</h3>
-    <p style="margin:0; line-height:1.55; font-size:14px;">
-      Desenvolvedor(a) com foco em <strong>Front-End</strong> (React + JavaScript) criando aplicações web como landing pages, interfaces de e-commerce, dashboards e sistemas integrados a APIs REST.
-      Trabalho com código limpo, componentes reutilizáveis e layouts responsivos, com foco em performance, acessibilidade e boa experiência do usuário.
-      Também tenho base para evoluir como <strong>Full-Stack</strong>, combinando meus estudos em <strong>.NET (C#, ASP.NET)</strong> com persistência em SQL.
-    </p>
-  </div>
+<!-- ═══════════════════════════════ 01 · SOBRE ═══════════════════════════════ -->
+<img src="./assets/headers/sobre.svg" width="100%" alt="01 · Sobre mim" />
 
-  <div style="flex:1 1 420px; max-width:420px; min-width:280px; background:rgba(11,16,32,0.92); border:1px solid rgba(34,211,238,0.25); border-radius:18px; padding:14px 16px;">
-    <h3 style="margin:0 0 10px; font-size:16px;">Stack (Tecnologias)</h3>
-    <div align="left">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="34" alt=".NET" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="34" alt="C#" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="34" alt="JavaScript" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="34" alt="TypeScript" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="34" alt="Python" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="34" alt="Node.js" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="34" alt="Express" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="34" alt="React" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="34" alt="Android" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="34" alt="Azure" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="34" alt="PostgreSQL" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="34" alt="MySQL" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="34" alt="Git" />
-    </div>
-  </div>
+<div align="center">
+  <img src="./assets/about.svg" width="100%" alt="Terminal: desenvolvedor Front-End com React e TypeScript, evoluindo para Full-Stack com .NET e SQL. Aberto a vagas de Front-End / Full-Stack." />
+</div>
 
-  <div style="flex:1 1 420px; max-width:420px; min-width:280px; background:rgba(11,16,32,0.92); border:1px solid rgba(34,211,238,0.25); border-radius:18px; padding:14px 16px;">
-    <h3 style="margin:0 0 10px; font-size:16px;">Redes Sociais</h3>
-    <p style="margin:0 0 12px; line-height:1.45; font-size:13px;">Conecte-se comigo e acompanhe meu progresso.</p>
-    <div align="center">
-      <div style="display:flex; flex-wrap:wrap; gap:8px; justify-content:center;">
-        <a href="mailto:ender.guaina@gmail.com">
-          <img src="https://img.shields.io/badge/Email-ender.guaina%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-        </a>
-        <a href="https://www.linkedin.com/in/ender-josue" target="_blank" rel="noreferrer">
-          <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-        </a>
-        <a href="https://github.com/EnderJGV" target="_blank" rel="noreferrer">
-          <img src="https://img.shields.io/github/followers/EnderJGV?style=for-the-badge&logo=github&logoColor=white&color=22c55e" alt="Followers" />
-        </a>
-        <a href="https://github.com/EnderJGV?tab=stars" target="_blank" rel="noreferrer">
-          <img src="https://img.shields.io/github/stars/EnderJGV?style=for-the-badge&logo=github&logoColor=white&color=38bdf8" alt="Stars" />
-        </a>
-       </div>
-    </div>
-  </div>
+<br/>
 
-  <div style="flex:1 1 860px; max-width:860px; min-width:280px; background:rgba(11,16,32,0.92); border:1px solid rgba(34,211,238,0.25); border-radius:18px; padding:14px 16px;">
-    <h3 style="margin:0 0 10px; font-size:16px;">Atividade no GitHub</h3>
-    <div align="center">
-      <img
-        src="https://github-readme-activity-graph.vercel.app/graph?username=EnderJGV&theme=github-dark&hide_border=true"
-        width="100%"
-        height="230"
-        alt="GitHub activity graph"
-      />
-    </div>
-  </div>
+<!-- ═══════════════════════════════ 02 · STACK ═══════════════════════════════ -->
+<img src="./assets/headers/stack.svg" width="100%" alt="02 · Stack & Ferramentas" />
 
-  <div style="flex:1 1 420px; max-width:420px; min-width:280px; background:rgba(11,16,32,0.92); border:1px solid rgba(34,211,238,0.25); border-radius:18px; padding:14px 16px;">
-    <h3 style="margin:0 0 10px; font-size:16px;">Commits & Streak</h3>
-    <div align="center">
-      <img
-        src="https://github-readme-stats.vercel.app/api?username=EnderJGV&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&bg_color=0b1020&title_color=38bdf8&text_color=ffffff&icon_color=22c55e"
-        height="165"
-        alt="GitHub stats"
-        style="max-width:100%;"
-      />
-      <img
-        src="https://github-readme-streak-stats.herokuapp.com/?user=EnderJGV&theme=tokyonight&hide_border=true&background=0b1020&ring=38bdf8&fire=22c55e"
-        height="165"
-        alt="GitHub streak"
-        style="max-width:100%; margin-top:10px;"
-      />
-    </div>
-  </div>
+<div align="center">
 
-  <div style="flex:1 1 420px; max-width:420px; min-width:280px; background:rgba(11,16,32,0.92); border:1px solid rgba(34,211,238,0.25); border-radius:18px; padding:14px 16px;">
-    <h3 style="margin:0 0 10px; font-size:16px;">Destaques</h3>
-    <ul style="margin:0; padding-left:18px; line-height:1.6; font-size:14px;">
-      <li>🎓 Formação em ADS e evolução para <strong>Full-Stack</strong>.</li>
-      <li>🏆 2° Lugar no Hackathon da Estação — <em>Hack: Desenvolvimento Web</em>.</li>
-      <li>🌍 Participação em projetos de código aberto.</li>
-      <li>🌱 Aprendizado contínuo: Node.js e Python.</li>
-    </ul>
-  </div>
+<table>
+  <tr>
+    <td align="center" width="25%"><b>🎨 Front-End</b></td>
+    <td align="center" width="25%"><b>⚙️ Back-End</b></td>
+    <td align="center" width="25%"><b>🗄️ Dados & Cloud</b></td>
+    <td align="center" width="25%"><b>🧰 Ferramentas</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind&perline=3&theme=dark" alt="React, TypeScript, JavaScript, HTML, CSS, Tailwind" /></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=dotnet,cs,nodejs,express,py,fastapi&perline=3&theme=dark" alt=".NET, C#, Node.js, Express, Python, FastAPI" /></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=postgres,mysql,azure&perline=3&theme=dark" alt="PostgreSQL, MySQL, Azure" /></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,postman,androidstudio&perline=3&theme=dark" alt="Git, GitHub, VS Code, Vercel, Postman, Android Studio" /></td>
+  </tr>
+</table>
 
-  <div style="flex:1 1 420px; max-width:420px; min-width:280px; background:rgba(11,16,32,0.92); border:1px solid rgba(34,211,238,0.25); border-radius:18px; padding:14px 16px;">
-    <h3 style="margin:0 0 10px; font-size:16px;">Certificações & Idiomas</h3>
-    <p style="margin:0 0 10px; font-size:14px; line-height:1.55;">
-      <strong>Certificações:</strong> Formação React Developer, Formação .NET Developer, LGPD, Web Development Front-End, JavaScript Algorithms and Data Structures.
-    </p>
-    <p style="margin:0; font-size:14px; line-height:1.55;">
-      <strong>Idiomas:</strong> Espanhol, Inglês (profissional), Português.
-    </p>
-  </div>
+</div>
 
-  <div style="flex:1 1 420px; max-width:420px; min-width:280px; background:rgba(11,16,32,0.92); border:1px solid rgba(34,211,238,0.25); border-radius:18px; padding:14px 16px;">
-    <h3 style="margin:0 0 10px; font-size:16px;">Top Linguagens</h3>
-    <div align="center">
-      <img
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=EnderJGV&theme=tokyonight&hide_border=true&layout=compact&bg_color=0b1020&title_color=38bdf8&text_color=ffffff&icon_color=22c55e"
-        height="160"
-        alt="Top languages"
-        style="max-width:100%;"
-      />
-    </div>
-  </div>
+<br/>
 
-  <div style="flex:1 1 420px; max-width:420px; min-width:280px; background:rgba(11,16,32,0.92); border:1px solid rgba(34,211,238,0.25); border-radius:18px; padding:14px 16px;">
-    <h3 style="margin:0 0 10px; font-size:16px;">Resumo & Troféus</h3>
-    <div align="center">
-      <img
-        src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EnderJGV&theme=tokyonight&hide_border=true"
-        height="150"
-        alt="Profile summary"
-        style="max-width:100%;"
-      />
-    </div>
-  </div>
+<!-- ═══════════════════════════════ 03 · PROJETOS ═══════════════════════════════ -->
+<img src="./assets/headers/projetos.svg" width="100%" alt="03 · Projetos em destaque" />
 
-  <div style="flex:1 1 420px; max-width:420px; min-width:280px; background:rgba(11,16,32,0.92); border:1px solid rgba(34,211,238,0.25); border-radius:18px; padding:14px 16px;">
-    <h3 style="margin:0 0 10px; font-size:16px;">Objetivo</h3>
-    <p style="margin:0; line-height:1.55; font-size:14px;">
-      Buscar oportunidades como <strong>Front-End Developer</strong> / <strong>Full-Stack Developer</strong> para contribuir desde o primeiro dia, seguir aprendendo e crescer com o time.
-    </p>
-  </div>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/EnderJGV/url-shorterner"><img src="./assets/projects/url-shortener.svg" width="100%" alt="URL Shortener API" /></a>
+      <sub><a href="https://github.com/EnderJGV/url-shorterner">📂 Repositório</a></sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/EnderJGV/person-crud-api"><img src="./assets/projects/person-crud-api.svg" width="100%" alt="Person CRUD API" /></a>
+      <sub><a href="https://github.com/EnderJGV/person-crud-api">📂 Repositório</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://git-find-nu.vercel.app"><img src="./assets/projects/gitfind.svg" width="100%" alt="GitFind" /></a>
+      <sub><a href="https://git-find-nu.vercel.app">🚀 Demo</a> · <a href="https://github.com/EnderJGV/GitFind">📂 Repositório</a></sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://coffe-model-e-commerce.vercel.app"><img src="./assets/projects/coffee-ecommerce.svg" width="100%" alt="Coffee E-Commerce" /></a>
+      <sub><a href="https://coffe-model-e-commerce.vercel.app">🚀 Demo</a> · <a href="https://github.com/EnderJGV/COFFE-MODEL-E-COMMERCE">📂 Repositório</a></sub>
+    </td>
+  </tr>
+</table>
 
-  <div style="flex:1 1 420px; max-width:420px; min-width:280px; background:rgba(11,16,32,0.92); border:1px solid rgba(34,211,238,0.25); border-radius:18px; padding:14px 16px;">
-    <h3 style="margin:0 0 10px; font-size:16px;">Formação & Evolução</h3>
-    <ul style="margin:0; padding-left:18px; line-height:1.6; font-size:14px;">
-      <li>Pós-graduação, Engenharia de Software — PUC Minas (jan/2026 - ago/2027).</li>
-      <li>CST, Análise e Desenvolvimento de Sistemas — Anhanguera (fev/2023 - jun/2025).</li>
-      <li>Curso Técnico Integrado, Técnico de TI — Guerino Casassanta (out/2021 - dez/2022).</li>
-      <li style="margin-top:6px;">Atualmente: React (JS/TS) + APIs REST e evolução em .NET + SQL.</li>
-    </ul>
-  </div>
+<div align="center">
+  <a href="https://github.com/EnderJGV?tab=repositories"><img src="https://img.shields.io/badge/Ver%20todos%20os%20reposit%C3%B3rios-%E2%86%92-22d3ee?style=for-the-badge&labelColor=070b18" alt="Ver todos os repositórios" /></a>
+</div>
+
+<br/>
+
+<!-- ═══════════════════════════════ 04 · ESTATÍSTICAS ═══════════════════════════════ -->
+<img src="./assets/headers/stats.svg" width="100%" alt="04 · Estatísticas" />
+
+<div align="center">
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://github-readme-stats.vercel.app/api?username=EnderJGV&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github&bg_color=070b18&title_color=22d3ee&text_color=cbd5e1&icon_color=22d3ee&ring_color=22d3ee&custom_title=Estat%C3%ADsticas%20no%20GitHub" width="100%" alt="Estatísticas no GitHub" />
+    </td>
+    <td width="50%" align="center">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EnderJGV&layout=compact&langs_count=8&hide_border=true&bg_color=070b18&title_color=22d3ee&text_color=cbd5e1&custom_title=Linguagens%20mais%20usadas" width="100%" alt="Linguagens mais usadas" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://streak-stats.demolab.com?user=EnderJGV&locale=pt_BR&hide_border=true&background=070b18&ring=22d3ee&fire=22d3ee&currStreakLabel=22d3ee&sideLabels=cbd5e1&currStreakNum=ffffff&sideNums=ffffff&dates=64748b&stroke=1e293b" width="70%" alt="Sequência de contribuições" />
+    </td>
+  </tr>
+</table>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EnderJGV/EnderJGV/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/EnderJGV/EnderJGV/output/github-snake.svg" width="100%" alt="Cobrinha comendo as contribuições" />
+</picture>
+
+</div>
+
+<br/>
+
+<!-- ═══════════════════════════════ 05 · TRAJETÓRIA ═══════════════════════════════ -->
+<img src="./assets/headers/trajetoria.svg" width="100%" alt="05 · Trajetória" />
+
+<div align="center">
+  <img src="./assets/timeline.svg" width="100%" alt="Formação: Técnico em TI (2021–2022), CST em ADS (2023–2025), Pós em Engenharia de Software na PUC Minas (2026–2027)" />
+  <br/><br/>
+  <img src="./assets/highlights.svg" width="100%" alt="Destaques: 2º lugar no Hackathon da Estação, open source, 5 certificações, 3 idiomas" />
+  <br/><br/>
+
+<img src="https://img.shields.io/badge/Forma%C3%A7%C3%A3o-React%20Developer-61DAFB?style=for-the-badge&logo=react&logoColor=61DAFB&labelColor=070b18" alt="Formação React Developer" />
+<img src="https://img.shields.io/badge/Forma%C3%A7%C3%A3o-.NET%20Developer-8B5CF6?style=for-the-badge&logo=dotnet&logoColor=white&labelColor=070b18" alt="Formação .NET Developer" />
+<img src="https://img.shields.io/badge/Web%20Dev-Front--End-F97316?style=for-the-badge&logo=html5&logoColor=F97316&labelColor=070b18" alt="Web Development Front-End" />
+<br/>
+<img src="https://img.shields.io/badge/JavaScript-Algorithms%20%26%20Data%20Structures-FACC15?style=for-the-badge&logo=javascript&logoColor=FACC15&labelColor=070b18" alt="JavaScript Algorithms and Data Structures" />
+<img src="https://img.shields.io/badge/LGPD-Prote%C3%A7%C3%A3o%20de%20Dados-22D3EE?style=for-the-badge&logo=letsencrypt&logoColor=22D3EE&labelColor=070b18" alt="LGPD" />
+
+</div>
+
+<br/>
+
+<!-- ═══════════════════════════════ 06 · CONTATO ═══════════════════════════════ -->
+<img src="./assets/headers/contato.svg" width="100%" alt="06 · Vamos conversar?" />
+
+<div align="center">
+
+Procuro oportunidades como **Front-End Developer** ou **Full-Stack Developer** para contribuir desde o primeiro dia, continuar aprendendo e crescer junto com o time.
+
+<a href="https://www.linkedin.com/in/ender-josue"><img src="https://img.shields.io/badge/Conecte--se%20no%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="36" /></a>
+&nbsp;
+<a href="mailto:ender.guaina@gmail.com"><img src="https://img.shields.io/badge/Envie%20um%20e--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" height="36" /></a>
+
+<br/><br/>
+
+<img src="./assets/footer.svg" width="100%" alt="Obrigado pela visita" />
+
 </div>

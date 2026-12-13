@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Formação: Técnico em TI (Guerino Casassanta, 2021–2022), CST em ADS (Anhanguera, 2023–2025), Pós em Engenharia de Software (PUC Minas, 2026–2027)">
+  <defs>
+    <linearGradient id="track" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="0.15" stop-color="#22d3ee"/>
+      <stop offset="0.7" stop-color="#38bdf8"/>
+      <stop offset="0.85" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', SFMono-Regular, Consolas, Menlo, monospace; }
+      text { white-space: pre; }
+      .pulse { animation: pulse 1.8s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes pulse { 0% { opacity: .6; transform: scale(1); } 100% { opacity: 0; transform: scale(2.6); } }
+      .flow { animation: flow 1.2s linear infinite; }
+      @keyframes flow { to { stroke-dashoffset: -24; } }
+    </style>
+  </defs>
+  <rect x="40" y="99" width="1120" height="3" rx="1.5" fill="url(#track)" opacity="0.35"/>
+  <path class="flow" d="M40 100.5 H1160" stroke="url(#track)" stroke-width="3" stroke-dasharray="12 12" fill="none"/>
+
+  <text x="200" y="62" text-anchor="middle" class="mono" font-size="15" fill="#64748b">out/2021 — dez/2022</text>
+  
+  <circle cx="200" cy="100" r="11" fill="#070b18" stroke="#22d3ee" stroke-width="3"/>
+  <circle cx="200" cy="100" r="5" fill="#22d3ee"/>
+  <path d="M200 116 v22" stroke="#22d3ee" stroke-opacity="0.4" stroke-width="2" stroke-dasharray="3 4"/>
+  <rect x="25" y="142" width="350" height="108" rx="16" fill="#0b1226" stroke="#22d3ee" stroke-opacity="0.3"/>
+  <rect x="25" y="142" width="350" height="3" rx="1.5" fill="#22d3ee" fill-opacity="0.8"/>
+  <text x="200" y="182" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#f1f5f9">Técnico Integrado em TI</text>
+  
+  <text x="200" y="216" text-anchor="middle" class="sans" font-size="16" fill="#22d3ee">Guerino Casassanta</text>
+  <text x="600" y="62" text-anchor="middle" class="mono" font-size="15" fill="#64748b">fev/2023 — jun/2025</text>
+  
+  <circle cx="600" cy="100" r="11" fill="#070b18" stroke="#22d3ee" stroke-width="3"/>
+  <circle cx="600" cy="100" r="5" fill="#22d3ee"/>
+  <path d="M600 116 v22" stroke="#22d3ee" stroke-opacity="0.4" stroke-width="2" stroke-dasharray="3 4"/>
+  <rect x="425" y="142" width="350" height="132" rx="16" fill="#0b1226" stroke="#22d3ee" stroke-opacity="0.3"/>
+  <rect x="425" y="142" width="350" height="3" rx="1.5" fill="#22d3ee" fill-opacity="0.8"/>
+  <text x="600" y="182" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#f1f5f9">CST em Análise e Desenv.</text>
+  <text x="600" y="208" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#f1f5f9">de Sistemas</text>
+  <text x="600" y="240" text-anchor="middle" class="sans" font-size="16" fill="#22d3ee">Anhanguera</text>
+  <text x="1000" y="62" text-anchor="middle" class="mono" font-size="15" fill="#64748b">jan/2026 — ago/2027</text>
+  <circle class="pulse" cx="1000" cy="100" r="11" fill="#a78bfa"/>
+  <circle cx="1000" cy="100" r="11" fill="#070b18" stroke="#a78bfa" stroke-width="3"/>
+  <circle cx="1000" cy="100" r="5" fill="#a78bfa"/>
+  <path d="M1000 116 v22" stroke="#a78bfa" stroke-opacity="0.4" stroke-width="2" stroke-dasharray="3 4"/>
+  <rect x="825" y="142" width="350" height="132" rx="16" fill="#0b1226" stroke="#a78bfa" stroke-opacity="0.3"/>
+  <rect x="825" y="142" width="350" height="3" rx="1.5" fill="#a78bfa" fill-opacity="0.8"/>
+  <text x="1000" y="182" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#f1f5f9">Pós-graduação em</text>
+  <text x="1000" y="208" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#f1f5f9">Engenharia de Software</text>
+  <text x="1000" y="240" text-anchor="middle" class="sans" font-size="16" fill="#a78bfa">PUC Minas  ·  em andamento</text>
+</svg>
